@@ -1,0 +1,12 @@
+{
+  "version": "3.0.0",
+  "notes": "### Nouveautés\n- SXM Remote devient Laurzya Remote, avec le style de Laurzya Mail (fond bleu, thème clair et sombre)\n- Copier-coller de texte, d'images et de fichiers dans les deux sens avec le PC distant\n- Ton dossier Téléchargements est partagé avec le PC distant (lecteur « Laurzya »)\n- Barre en haut de l'écran en plein écran pour réduire ou fermer la session\n- Mises à jour directement depuis l'application\n- Paquets .deb (Debian) et .rpm (Fedora)\n### Sécurité\n- Le mot de passe n'apparaît plus dans la liste des programmes en cours\n- Mise à jour vérifiée par empreinte avant installation\n### Corrections\n- Messages clairs quand le mot de passe est faux, a expiré, ou que le PC est injoignable",
+  "deb": {
+    "file": "3.0.0/laurzya-remote_3.0.0_amd64.deb",
+    "sha256": "52fb21bdf9a0b7467720dba5bf8045d4ae90ce3d1ca3739ac5ce845074133b42"
+  },
+  "rpm": {
+    "file": "3.0.0/laurzya-remote-3.0.0-1.x86_64.rpm",
+    "sha256": "245b4bf01b0b4bf85b25f1ef6a0400d24b991dd437501d9f101a140e0627fe73"
+  }
+}
