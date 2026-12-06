@@ -1,10 +1,10 @@
 {
-  "version": "3.1.3",
-  "notes": "### Nouveautés\n- Nouveau bouton Contact : ouvre ta messagerie sur un message pour contact@laurzya.com.",
-  "notes_en": "### What’s new\n- New Contact button: opens your mail app on a new message to contact@laurzya.com.",
-  "notes_es": "### Novedades\n- Nuevo botón Contacto: abre tu correo con un mensaje nuevo para contact@laurzya.com.",
+  "version": "3.2.1",
+  "notes": "### Nouveautés\n- Le bouton Contact devient une icône enveloppe à côté du bouton des mises à jour.",
+  "notes_en": "### What’s new\n- The Contact button is now an envelope icon next to the update button.",
+  "notes_es": "### Novedades\n- El botón Contacto es ahora un icono de sobre junto al botón de actualizaciones.",
   "deb": {
-    "file": "3.1.3/laurzya-remote_3.1.3_amd64.deb",
-    "sha256": "68111749166b82da96319164682c3f1c46959c0b25e327fa0c577ffe57c3d879"
+    "file": "3.2.1/laurzya-remote_3.2.1_amd64.deb",
+    "sha256": "72084d53f339f7d98e0af7d00454a872e652fbdcc27b5e4a55042569174efe13"
   }
 }
