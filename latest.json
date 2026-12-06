@@ -1,10 +1,10 @@
 {
-  "version": "3.1.1",
-  "notes": "### Nouveautés\n- Nouveau logo et nouvelle icône : le manchot Tux, dans le style de Laurzya Mail. Aucun changement de fonction.",
-  "notes_en": "### What’s new\n- New logo and icon: Tux the penguin, in the Laurzya Mail style. No functional changes.",
-  "notes_es": "### Novedades\n- Nuevo logotipo e icono: el pingüino Tux, al estilo de Laurzya Mail. Sin cambios de funciones.",
+  "version": "3.1.2",
+  "notes": "### Nouveautés\n- Nouveau logo et nouvelle icône : le même manchot Tux que Laurzya PDF, avec l'objet de l'application. Aucun changement de fonction.",
+  "notes_en": "### What’s new\n- New logo and icon: the same Tux penguin as Laurzya PDF, with the app’s own object. No functional changes.",
+  "notes_es": "### Novedades\n- Nuevo logotipo e icono: el mismo pingüino Tux que Laurzya PDF, con el objeto propio de la aplicación. Sin cambios de funciones.",
   "deb": {
-    "file": "3.1.1/laurzya-remote_3.1.1_amd64.deb",
-    "sha256": "74ca22cfc172b47d594de51052e7fc1e5830a10b67b61fea58d3aa4ad4fc184c"
+    "file": "3.1.2/laurzya-remote_3.1.2_amd64.deb",
+    "sha256": "2f97c4a5965a5e3ce8f031efdae9bd00cedd0f36800ff4f28307723da111d276"
   }
 }
