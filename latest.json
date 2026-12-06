@@ -1,14 +1,10 @@
 {
-  "version": "3.1.0",
-  "notes": "### Nouveautés\n- L'application parle français, anglais et espagnol : boutons FR / EN / ES en haut à droite\n- Au premier lancement, la langue de l'ordinateur est choisie automatiquement\n- Les nouveautés des mises à jour s'affichent dans la langue choisie",
-  "notes_en": "### What's new\n- The app speaks French, English and Spanish: FR / EN / ES buttons at the top right\n- On first launch, the computer's language is picked automatically\n- Update notes are shown in the chosen language",
-  "notes_es": "### Novedades\n- La aplicación habla francés, inglés y español: botones FR / EN / ES arriba a la derecha\n- En el primer inicio, se elige automáticamente el idioma del ordenador\n- Las novedades de las actualizaciones se muestran en el idioma elegido",
+  "version": "3.1.1",
+  "notes": "### Nouveautés\n- Nouveau logo et nouvelle icône : le manchot Tux, dans le style de Laurzya Mail. Aucun changement de fonction.",
+  "notes_en": "### What’s new\n- New logo and icon: Tux the penguin, in the Laurzya Mail style. No functional changes.",
+  "notes_es": "### Novedades\n- Nuevo logotipo e icono: el pingüino Tux, al estilo de Laurzya Mail. Sin cambios de funciones.",
   "deb": {
-    "file": "3.1.0/laurzya-remote_3.1.0_amd64.deb",
-    "sha256": "269d05f7309941f71a373d0e0bccd9e8d698fa15e17c505fbcfd2b6524d40c66"
-  },
-  "rpm": {
-    "file": "3.1.0/laurzya-remote-3.1.0-1.x86_64.rpm",
-    "sha256": "8579ba28ae4f16808c97ccac08efd6821358eaf8f7cdc6a4a0919d299909cf6e"
+    "file": "3.1.1/laurzya-remote_3.1.1_amd64.deb",
+    "sha256": "74ca22cfc172b47d594de51052e7fc1e5830a10b67b61fea58d3aa4ad4fc184c"
   }
 }
