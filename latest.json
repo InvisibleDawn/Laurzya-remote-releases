@@ -6,5 +6,9 @@
   "deb": {
     "file": "3.3.0/laurzya-remote_3.3.0_amd64.deb",
     "sha256": "cde4f67ca2096d9477441d6e307c06a1a310d0d2325e0161833baa4932475cef"
+  },
+  "exe": {
+    "file": "3.3.0/laurzya-remote_3.3.0_x64-setup.exe",
+    "sha256": "0221d5123eb718f4239402c23a6294f79b09d0e53b9529e631dbeb498c958ff1"
   }
 }
